@@ -1,0 +1,70 @@
+================================================================================
+                         MOVE SCREEN — LICENCIA DE USO
+================================================================================
+
+Copyright © 2026 Antigravity. Todos los derechos reservados.
+
+SOFTWARE PROPIETARIO — PROHIBIDA SU REPRODUCCIÓN Y MODIFICACIÓN
+
+Este software, incluyendo pero no limitándose a su código fuente, código
+compilado, interfaz gráfica de usuario (UI), logotipo, iconos, diseño visual,
+estructura de archivos, flujos de trabajo y cualquier otro contenido creado
+por Antigravity, es propiedad exclusiva de su autor y está protegido por las
+leyes de derechos de autor aplicables.
+
+QUEDA ESTRICTAMENTE PROHIBIDO, sin autorización escrita previa del titular:
+
+  1. Copiar, reproducir o distribuir total o parcialmente este software.
+  2. Modificar, adaptar, traducir o crear obras derivadas del mismo.
+  3. Realizar ingeniería inversa, descompilar o desensamblar el software.
+  4. Eliminar, alterar u ocultar cualquier aviso de propiedad o copyright.
+  5. Utilizar el logotipo, nombre comercial "Move Screen" o identidad visual
+     de Antigravity con fines propios o comerciales.
+  6. Sublicenciar, vender, alquilar o ceder el software a terceros.
+
+USO PERMITIDO:
+
+  Este software se distribuye únicamente para uso personal del usuario final
+  autorizado. No se transfiere ningún derecho de propiedad intelectual al
+  usuario mediante la entrega o uso de este software.
+
+--------------------------------------------------------------------------------
+LIBRERÍAS Y COMPONENTES DE TERCEROS
+--------------------------------------------------------------------------------
+
+Este software hace uso de las siguientes tecnologías de código abierto, las
+cuales conservan sus propias licencias y NO son propiedad de Antigravity:
+
+  • Electron — Licencia MIT
+    Copyright © OpenJS Foundation y colaboradores
+    https://www.electronjs.org/
+
+  • scrcpy — Licencia Apache 2.0
+    Copyright © Genymobile y colaboradores
+    https://github.com/Genymobile/scrcpy
+
+  • ADB (Android Debug Bridge) — Licencia Apache 2.0
+    Copyright © Google Inc.
+    https://developer.android.com/
+
+  • Node.js — Licencia MIT
+    Copyright © OpenJS Foundation y colaboradores
+    https://nodejs.org/
+
+Las licencias completas de los componentes de terceros se encuentran en sus
+respectivos repositorios y documentación oficial.
+
+--------------------------------------------------------------------------------
+SIN GARANTÍAS
+
+Este software se proporciona "tal cual", sin garantía de ningún tipo, expresa
+o implícita. El autor no será responsable por daños directos, indirectos,
+incidentales o consecuentes derivados del uso o imposibilidad de uso del
+software.
+
+--------------------------------------------------------------------------------
+
+Para consultas de licenciamiento comercial o autorización de uso:
+  Antigravity — contacto disponible a través de los canales oficiales.
+
+================================================================================
